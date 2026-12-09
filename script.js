@@ -85,7 +85,7 @@ const floorData = {
             {no: 9101, type: "IPD", info: "Queen Bed\n복사열 심함(판매지양)"}, {no: 9102, type: "IPD", info: "Queen Bed"}, {no: 9103, type: "IPD", info: "Queen Bed"}, 
             {no: 9105, type: "IPD", info: "Queen Bed\n넷플릭스X"}, {no: 9106, type: "IPD", info: "Queen Bed\n넷플릭스X"}, {no: 9107, type: "IPD", info: "Queen Bed"}, 
             {no: 9108, type: "IPD", info: "Queen Bed\n넷플릭스X"}, {no: 9109, type: "IPD", info: "Queen Bed"}, {no: 9110, type: "IPD", info: "Queen Bed"}, 
-            {no: 9111, type: "IPD", info: "Queen Bed"}, {no: 9112, type: "IPD", info: "Queen Bed\n음식냄새 판매금지(당직객실)"}, {no: 9113, type: "IPD", info: "Queen Bed"},
+            {no: 9111, type: "IPD", info: "Queen Bed"}, {no: 9112, type: "IPD", info: "Queen Bed\n음식냄새 판매금지(당직객실)", broken: true}, {no: 9113, type: "IPD", info: "Queen Bed"},
             {no: 9115, type: "IPD", info: "Queen Bed"}, {no: 9116, type: "IPD", info: "Queen Bed"}, {no: 9117, type: "IPD", info: "Queen Bed"}, 
             {no: 9118, type: "IPD", info: "Queen Bed"}, {no: 9119, type: "IPD", info: "Queen Bed\n26/8/31 객실 누수로 O-O-O"}, {no: 9120, type: "IPD", info: "Queen Bed"}, 
             {no: 9121, type: "IPD", info: "Queen Bed"}, {no: 9122, type: "IPD", info: "Queen Bed"}, {no: 9123, type: "IPD", info: "Queen Bed"}, 

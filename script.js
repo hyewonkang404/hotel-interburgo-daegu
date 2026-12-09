@@ -294,24 +294,24 @@ const complexFloorData = {
         { num: '3010', type: 'pst', r: 15, c: 4, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
         { num: '3011', type: 'pes', r: 16, c: 4, d: '1 Double + 2 Singles', img: ['images/pes_1.jpg', 'images/pes_2.jpg'] }, 
         { num: '3012', type: 'pst', r: 16, c: 2, d: '1 Double + 1 Single', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
-        { num: '3013', type: 'pst', r: 15, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
+        { num: '3013', type: 'pst', r: 15, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'], terrace: 'left' },
         { num: '3009', type: 'pst', r: 14, c: 4, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] }, 
-        { num: '3015', type: 'pst', r: 14, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
+        { num: '3015', type: 'pst', r: 14, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'], terrace: 'left' },
         { num: '3008', type: 'pst', r: 13, c: 4, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] }, 
-        { num: '3016', type: 'pst', r: 13, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
+        { num: '3016', type: 'pst', r: 13, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'], terrace: 'left' },
         { num: '3007', type: 'psd', r: 12, c: 4, d: 'Double Bed', img: ['images/psd_1.jpg', 'images/psd_2.jpg'] }, 
         { num: '3017', type: 'psd', r: 12, c: 2, d: 'Double Bed', img: ['images/psd_1.jpg', 'images/psd_2.jpg'] },
         { num: '3006', type: 'psd', r: 11, c: 4, d: 'Double Bed', img: ['images/psd_1.jpg', 'images/psd_2.jpg'] }, 
         { num: '3018', type: 'pst', r: 11, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
         { num: '3005', type: 'pst', r: 8, c: 4, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },  
-        { num: '3019', type: 'pst', r: 10, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
+        { num: '3019', type: 'pst', r: 10, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'], terrace: 'left' },
         { num: '3003', type: 'pst', r: 7, c: 4, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },  
-        { num: '3020', type: 'pst', r: 9, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
+        { num: '3020', type: 'pst', r: 9, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'], terrace: 'left' },
         { num: '3002', type: 'pst', r: 6, c: 4, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },  
-        { num: '3021', type: 'pst', r: 8, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
+        { num: '3021', type: 'pst', r: 8, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'], terrace: 'left' },
         { num: '3001', type: 'pst', r: 5, c: 4, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },  
-        { num: '3022', type: 'pst', r: 7, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
-        { num: '3023', type: 'pst', r: 6, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] }, 
+        { num: '3022', type: 'pst', r: 7, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'], terrace: 'left' },
+        { num: '3023', type: 'pst', r: 6, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'], terrace: 'left' }, 
         { num: '3025', type: 'pst', r: 5, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
         { num: '3026', type: 'pst', r: 4, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] }, 
         { num: '3027', type: 'psd', r: 3, c: 2, d: 'Double Bed', img: ['images/psd_1.jpg', 'images/psd_2.jpg'] },
@@ -344,16 +344,16 @@ const complexFloorData = {
     ],
     'dynamic-grid-5f': [
         { num: '5011', type: 'psd', r: 17, c: 4, d: 'Double Bed\n온수불량', img: ['images/psd_1.jpg', 'images/psd_2.jpg'] }, { num: '5012', type: 'pst', r: 17, c: 2, d: '2 Single Beds\n온수불량', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
-        { num: '5010', type: 'pst', r: 16, c: 4, d: '2 Single Beds\n온수불량', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] }, { num: '5013', type: 'pst', r: 16, c: 2, d: '2 Single Beds\n온수불량', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
-        { num: '5009', type: 'pst', r: 15, c: 4, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] }, { num: '5015', type: 'pst', r: 15, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
-        { num: '5008', type: 'pst', r: 14, c: 4, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] }, { num: '5016', type: 'pst', r: 14, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
+        { num: '5010', type: 'pst', r: 16, c: 4, d: '2 Single Beds\n온수불량', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] }, { num: '5013', type: 'pst', r: 16, c: 2, d: '2 Single Beds\n온수불량', img: ['images/pst_1.jpg', 'images/pst_2.jpg'], terrace: 'left' },
+        { num: '5009', type: 'pst', r: 15, c: 4, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] }, { num: '5015', type: 'pst', r: 15, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'], terrace: 'left' },
+        { num: '5008', type: 'pst', r: 14, c: 4, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] }, { num: '5016', type: 'pst', r: 14, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'], terrace: 'left' },
         { num: '5007', type: 'pst', r: 13, c: 4, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] }, { num: '5017', type: 'pst', r: 13, c: 2, d: '2 Single Beds\n우천시 누수 발생 확인 후 판매', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
         { num: '5006', type: 'psd', r: 12, c: 4, d: 'Double Bed', img: ['images/psd_1.jpg', 'images/psd_2.jpg'] }, { num: '5018', type: 'pst', r: 12, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
-        { num: '5005', type: 'pst', r: 9, c: 4, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] }, { num: '5019', type: 'pst', r: 11, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
-        { num: '5003', type: 'pst', r: 8, c: 4, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] }, { num: '5020', type: 'pst', r: 10, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
-        { num: '5002', type: 'pst', r: 7, c: 4, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] }, { num: '5021', type: 'pst', r: 9, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
-        { num: '5001', type: 'pst', r: 6, c: 4, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] }, { num: '5022', type: 'pst', r: 8, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
-        { num: '5023', type: 'pst', r: 7, c: 2, d: '2 Single Beds\n우천시 누수 발생 확인 후 판매', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] }, { num: '5025', type: 'pst', r: 6, c: 2, d: '2 Single Beds\n우천시 누수 발생 확인 후 판매', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
+        { num: '5005', type: 'pst', r: 9, c: 4, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] }, { num: '5019', type: 'pst', r: 11, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'], terrace: 'left' },
+        { num: '5003', type: 'pst', r: 8, c: 4, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] }, { num: '5020', type: 'pst', r: 10, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'], terrace: 'left' },
+        { num: '5002', type: 'pst', r: 7, c: 4, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] }, { num: '5021', type: 'pst', r: 9, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'], terrace: 'left' },
+        { num: '5001', type: 'pst', r: 6, c: 4, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] }, { num: '5022', type: 'pst', r: 8, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'], terrace: 'left' },
+        { num: '5023', type: 'pst', r: 7, c: 2, d: '2 Single Beds\n우천시 누수 발생 확인 후 판매', img: ['images/pst_1.jpg', 'images/pst_2.jpg'], terrace: 'left' }, { num: '5025', type: 'pst', r: 6, c: 2, d: '2 Single Beds\n우천시 누수 발생 확인 후 판매', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
         { num: '5026', type: 'pst', r: 5, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] }, { num: '5027', type: 'pst', r: 4, c: 2, d: '2 Single Beds\n우천시 누수 발생', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
         { num: '5028', type: 'pst', r: 3, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] }, { num: '5029', type: 'pst', r: 2, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
         { num: '5031', type: 'psd', r: 1, c: 4, d: 'Double Bed', img: ['images/psd_1.jpg', 'images/psd_2.jpg'] }, { num: '5030', type: 'pds', r: 1, c: 2, d: '대표님객실' },
@@ -398,6 +398,17 @@ function buildArchitectLayout() {
             card.style.gridRow = room.r;
             card.style.gridColumn = room.c;
             card.innerHTML = `<div class="rn">${room.num}</div><div class="rt">${room.type.toUpperCase()}</div>`;
+
+            // 테라스 표시 요소 추가
+            if (room.terrace) {
+                const terraceEl = document.createElement('div');
+                terraceEl.className = `room-terrace terrace-${room.terrace}`;
+                terraceEl.innerText = '테라스';
+                // 테라스 클릭 시 객실 모달이 뜨는 것을 원치 않으면 아래 줄 주석 해제
+                // terraceEl.onclick = (e) => e.stopPropagation();
+                card.appendChild(terraceEl);
+            }
+            
             targetGrid.appendChild(card);
         });
     }

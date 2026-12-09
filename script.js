@@ -13,7 +13,7 @@ window.onload = () => {
 const floorData = {
     5: {
         title: "5TH FLOOR",
-        riverRooms: [5101, 5102, 5103, 5105, 5106, {no: 5107, type: "IDT", info : "2 Single Beds\n비데 악취(판매지양)"}, 5108, 5109, 5110, 5111, 5112, 5113, 5115, 5116, 5117, 5118, 5119, 5120, 5121, 5122, 5123, 5125, 5126, 5127, 5128],
+        riverRooms: [5101, 5102, 5103, 5105, 5106, {no: 5107, type: "IDT", info : "2 Single Beds\n악취O-O-O(12/8~12/31)", broken: 'right'}, {no: 5108, type: "IDT", info : "2 Single Beds\n하수구 악취O-O-O(12/9~12/11)", broken: 'right'}, 5109, 5110, 5111, 5112, 5113, 5115, 5116, 5117, 5118, 5119, 5120, 5121, 5122, 5123, 5125, 5126, 5127, 5128],
         parkRooms: [
             {no: 5159, type: "IES", info: "King Bed\n욕실타입 : 샤워부스"}, {no: 5158, type: "IDD", info: "Handicapped Room"}, 
             {no: 5157, type: "IDT", info: "2 Single Beds"}, {no: 5156, type: "IDT", info: "2 Single Beds"}, {no: 5155, type: "IDT", info: "2 Single Beds"}, 
@@ -28,7 +28,7 @@ const floorData = {
         title: "6TH FLOOR",
         riverRooms: [6101, 6102, 6103, 6105, 6106, 6107, 6108, 6109, 6110, 6111, 6112, 6113, 6115, 6116, 6117, 6118, 6119, 6120, 6121, 6122, 6123, 6125, 6126, 6127, 6128],
         parkRooms: [
-            {no: 6159, type: "IES", info: "King Bed\n욕실타입 : 샤워부스"}, {no: 6158, type: "IDD", info: "Handicapped Room"}, 
+            {no: 6159, type: "IES", info: "King Bed\n욕실타입 : 샤워부스\n비데리모컨고장O-O-O, as 신청중", broken: 'right'}, {no: 6158, type: "IDD", info: "Handicapped Room"}, 
             {no: 6157, type: "IDT", info: "2 Single Beds"}, {no: 6156, type: "IDT", info: "2 Single Beds"}, {no: 6155, type: "IDT", info: "2 Single Beds"}, 
             {no: 6153, type: "IDT", info: "2 Single Beds"}, {no: 6152, type: "IDT", info: "2 Single Beds"}, {no: 6151, type: "IDT", info: "2 Single Beds"}, 
             {no: 6150, type: "IDT", info: "2 Single Beds"}, {no: 6139, type: "IDT", info: "2 Single Beds"}, {no: 6138, type: "IDT", info: "2 Single Beds"}, 
@@ -44,7 +44,7 @@ const floorData = {
             {no: 7105, type: "IDT", info: "2 Single Beds"}, {no: 7106, type: "IDT", info: "2 Single Beds"}, {no: 7107, type: "IDT", info: "2 Single Beds"}, 
             {no: 7108, type: "IDT", info: "2 Single Beds"}, {no: 7109, type: "IDT", info: "2 Single Beds"}, {no: 7110, type: "IDT", info: "2 Single Beds"}, 
             {no: 7111, type: "IDD", info: "Queen Bed"}, {no: 7112, type: "IDD", info: "Queen Bed"}, 
-            {no: 7113, type: "IDT", info: "2 Single Beds"}, {no: 7115, type: "IDT", info: "2 Single Beds"}, {no: 7116, type: "IDT", info: "2 Single Beds"}, 
+            {no: 7113, type: "IDT", info: "2 Single Beds"}, {no: 7115, type: "IDT", info: "2 Single Beds"}, {no: 7116, type: "IDT", info: "2 Single Beds\n악취O-O-O(12/6-12/31)", broken: 'right'}, 
             {no: 7117, type: "IDT", info: "2 Single Beds"}, {no: 7118, type: "IDT", info: "2 Single Beds"}, {no: 7119, type: "IDT", info: "2 Single Beds"}, 
             {no: 7120, type: "IDT", info: "2 Single Beds"}, {no: 7121, type: "IDT", info: "2 Single Beds"}, {no: 7122, type: "IDT", info: "2 Single Beds\n26/8/31 객실 누수로 O-O-O"}, 
             {no: 7123, type: "IDT", info: "2 Single Beds"}, {no: 7125, type: "IDT", info: "2 Single Beds\n세면대 밑 목재 불량(판매지양)"}, {no: 7126, type: "IDT", info: "2 Single Beds"}, 
@@ -65,9 +65,9 @@ const floorData = {
         title: "8TH FLOOR",
         riverRooms: [
             {no: 8101, type: "IFT", info: "Double + Single"}, {no: 8102, type: "IFT", info: "Double + Single"}, {no: 8103, type: "IFT", info: "Double + Single"}, 
-            {no: 8105, type: "IFT", info: "Double + Single"}, {no: 8106, type: "IFT", info: "Double + Single"}, {no: 8107, type: "IFT", info: "Double + Single"}, 
+            {no: 8105, type: "IFT", info: "Double + Single"}, {no: 8106, type: "IFT", info: "Double + Single"}, {no: 8107, type: "IFT", info: "Double + Single\n악취O-O-O(12/7~12/11)", broken: 'right'}, 
             {no: 8108, type: "IFT", info: "Double + Single"}, {no: 8109, type: "IFT", info: "Double + Single"}, {no: 8110, type: "IFT", info: "Double + Single"}, 
-            {no: 8111, type: "IDD", info: "Queen Bed"}, {no: 8112, type: "IDD", info: "Queen Bed"}, {no: 8113, type: "IDD", info: "Queen Bed"},
+            {no: 8111, type: "IDD", info: "Queen Bed"}, {no: 8112, type: "IDD", info: "Queen Bed\n악취O-O-O(12/5-12/11)", broken: 'right'}, {no: 8113, type: "IDD", info: "Queen Bed"},
             {no: 8115, type: "IDD", info: "Queen Bed"}, {no: 8116, type: "IDD", info: "Queen Bed"}, {no: 8117, type: "IDD", info: "Queen Bed"}, 
             {no: 8118, type: "IDD", info: "Queen Bed"}, {no: 8119, type: "IDD", info: "Queen Bed"}, {no: 8120, type: "IDD", info: "Queen Bed"}, 
             {no: 8121, type: "IDD", info: "Queen Bed"}, {no: 8122, type: "IDD", info: "Queen Bed"}, {no: 8123, type: "IDD", info: "Queen Bed"}, 
@@ -315,7 +315,7 @@ const complexFloorData = {
         { num: '3025', type: 'pst', r: 5, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
         { num: '3026', type: 'pst', r: 4, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] }, 
         { num: '3027', type: 'psd', r: 3, c: 2, d: 'Double Bed', img: ['images/psd_1.jpg', 'images/psd_2.jpg'] },
-        { num: '3028', type: 'pst', r: 2, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] }, 
+        { num: '3028', type: 'pst', r: 2, c: 2, d: '2 Single Beds\n악취O-O-O(12/9~12/31)', img: ['images/pst_1.jpg', 'images/pst_2.jpg'], broken: 'right' }, 
         { num: '3029', type: 'pfs', r: 1, c: 2, d: '1 Double + 2 Singles', img: ['images/pfs_1.jpg', 'images/pfs_2.jpg'] },
         { num: '3030', type: 'pst', r: 1, c: 4, d: '2 Single Beds\n우천시 누수 발생', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] }, 
         { num: '3031', type: 'pst', r: 1, c: 5, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] }, 
@@ -362,7 +362,7 @@ const complexFloorData = {
         { num: '5035', type: 'pbd', r: 1, c: 11, d: '\n층 타입 : 복층\n침대타입 : King Bed + 복층에 2 Single Beds\n욕실타입 : 샤워부스', img: ['images/5033_1.jpg'] }, 
         { num: '5036', type: 'pbl', r: 1, c: 13, d: '\n층 타입 : 복층\n침대타입 : King Bed\n욕실타입 : 월풀', img: ['images/5036_1.jpg'] },
         { num: '5037', type: 'pbd', r: 4, c: 13, d: '\n층 타입 : 복층\n침대타입 : King Bed + 복층에 2 Single Beds\n욕실타입 : 샤워부스\n안전기 고장(판매지양)', img: ['images/5037_1.jpg'] }, 
-        { num: '5038', type: 'pbd', r: 4, c: 11, d: '\n층 타입 : 복층\n침대타입 : King Bed + 복층에 2 Single Beds\n욕실타입 : 샤워부스', img: ['images/5038_1.jpg'] },
+        { num: '5038', type: 'pbd', r: 4, c: 11, d: '\n층 타입 : 복층\n침대타입 : King Bed + 복층에 2 Single Beds\n욕실타입 : 샤워부스\n비데커버파손O-O-O(12/8~12/10)', img: ['images/5038_1.jpg'], broken: 'right' },
         { num: '5039', type: 'pbs', r: 4, c: 9, d: '\n층 타입 : 단층\n침대타입 : 2 Single Beds\n욕실타입 : 욕조', img: ['images/5039_1.jpg'] }, 
         { num: '5050', type: 'pbr', r: 4, c: 7, d: '\n층 타입 : 복층\n침대타입 : 2 Double Beds\n욕실타입 : 월풀', img: ['images/5050_1.jpg'] }
     ],
@@ -407,6 +407,14 @@ function buildArchitectLayout() {
                 // 테라스 클릭 시 객실 모달이 뜨는 것을 원치 않으면 아래 줄 주석 해제
                 // terraceEl.onclick = (e) => e.stopPropagation();
                 card.appendChild(terraceEl);
+            }
+
+            // 고장 객실 표시 (룸카드 오른쪽)
+            if (room.broken) {
+                const brokenEl = document.createElement('div');
+                brokenEl.className = `room-broken broken-${room.broken}`;
+                brokenEl.innerText = '고장';
+                card.appendChild(brokenEl);
             }
             
             targetGrid.appendChild(card);

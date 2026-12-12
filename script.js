@@ -376,7 +376,7 @@ const complexFloorData = {
         { num: '5035', type: 'pbd', r: 1, c: 11, d: '\n층 타입 : 복층\n침대타입 : King Bed + 복층에 2 Single Beds\n욕실타입 : 샤워부스', img: ['images/5033_1.jpg'] }, 
         { num: '5036', type: 'pbl', r: 1, c: 13, d: '\n층 타입 : 복층\n침대타입 : King Bed\n욕실타입 : 월풀', img: ['images/5036_1.jpg'] },
         { num: '5037', type: 'pbd', r: 4, c: 13, d: '\n층 타입 : 복층\n침대타입 : King Bed + 복층에 2 Single Beds\n욕실타입 : 샤워부스\n안전기 고장(판매지양)', img: ['images/5037_1.jpg'] }, 
-        { num: '5038', type: 'pbd', r: 4, c: 11, d: '\n층 타입 : 복층\n침대타입 : King Bed + 복층에 2 Single Beds\n욕실타입 : 샤워부스\n비데커버파손O-O-O(12/8~12/10)', img: ['images/5038_1.jpg'], broken: 'right' },
+        { num: '5038', type: 'pbd', r: 4, c: 11, d: '\n층 타입 : 복층\n침대타입 : King Bed + 복층에 2 Single Beds\n욕실타입 : 샤워부스\n비데커버파손O-O-O(12/8~12/11)', img: ['images/5038_1.jpg'] },
         { num: '5039', type: 'pbs', r: 4, c: 9, d: '\n층 타입 : 단층\n침대타입 : 2 Single Beds\n욕실타입 : 욕조', img: ['images/5039_1.jpg'] }, 
         { num: '5050', type: 'pbr', r: 4, c: 7, d: '\n층 타입 : 복층\n침대타입 : 2 Double Beds\n욕실타입 : 월풀', img: ['images/5050_1.jpg'] }
     ],

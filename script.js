@@ -454,6 +454,17 @@ function checkMobileClose() {
     }
 }
 
+function toggleChatWidget() {
+    const panel = document.getElementById('chat-widget-panel');
+    if (!panel) return;
+    panel.classList.toggle('hidden');
+}
+
+function closeWidgetModal(modalId) {
+    const modal = document.getElementById(modalId);
+    if (modal) modal.classList.add('hidden');
+}
+
 // 본관(floorData) + 파크빌리지(complexFloorData) 전체 객실 통합 목록 생성
 function getAllRoomsData() {
     const rooms = [];

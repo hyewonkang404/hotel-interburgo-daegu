@@ -512,6 +512,31 @@ function getAllRoomsData() {
         });
     }
 
+    // 3. 파크빌리지 2층 객실 (#f2 .room-card)
+    const f2Cards = document.querySelectorAll('#f2 .room-card');
+    f2Cards.forEach(card => {
+        const noEl = card.querySelector('.rn');
+        const typeEl = card.querySelector('.rt');
+        const roomNo = noEl ? noEl.innerText.trim() : '';
+        const roomType = typeEl ? typeEl.innerText.trim() : '-';
+
+        // onclick="showPvModal('2001', 'PST', '2 Single Beds', ...)" 에서 3번째 인자(세부사항) 추출
+        const onclickAttr = card.getAttribute('onclick') || '';
+        const match = onclickAttr.match(/showPvModal\([^,]+,\s*[^,]+,\s*'([^']*)'/);
+        const infoText = match ? match[1] : '등록된 히스토리/세부사항이 없습니다.';
+
+        if (roomNo) {
+            rooms.push({
+                building: '파크빌리지',
+                floor: '2F',
+                no: roomNo,
+                type: roomType,
+                info: infoText,
+                broken: card.classList.contains('is-broken')
+            });
+        }
+    });
+
     return rooms;
 }
 

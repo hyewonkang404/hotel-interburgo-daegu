@@ -370,7 +370,7 @@ const complexFloorData = {
         { num: '5023', type: 'pst', r: 7, c: 2, d: '2 Single Beds\n우천시 누수 발생 확인 후 판매', img: ['images/pst_1.jpg', 'images/pst_2.jpg'], terrace: 'left' }, { num: '5025', type: 'pst', r: 6, c: 2, d: '2 Single Beds\n우천시 누수 발생 확인 후 판매', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
         { num: '5026', type: 'pst', r: 5, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] }, { num: '5027', type: 'pst', r: 4, c: 2, d: '2 Single Beds\n우천시 누수 발생', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
         { num: '5028', type: 'pst', r: 3, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] }, { num: '5029', type: 'pst', r: 2, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
-        { num: '5031', type: 'psd', r: 1, c: 4, d: 'Double Bed', img: ['images/psd_1.jpg', 'images/psd_2.jpg'] }, { num: '5030', type: 'pds', r: 1, c: 2, d: '대표님객실', broken: 'righgt' },
+        { num: '5031', type: 'psd', r: 1, c: 4, d: 'Double Bed', img: ['images/psd_1.jpg', 'images/psd_2.jpg'] }, { num: '5030', type: 'pds', r: 1, c: 2, d: '대표님객실', broken: 'right' },
         { num: '5032', type: 'pbn', r: 1, c: 7, d: '\n층 타입 : 단층\n침대타입 : King Bed\n욕실타입 : 샤워부스', img: ['images/5032_1.jpg'] }, 
         { num: '5033', type: 'pbd', r: 1, c: 9, d: '\n층 타입 : 복층\n침대타입 : King Bed + 복층에 2 Single Beds\n욕실타입 : 샤워부스', img: ['images/5033_1.jpg'] },
         { num: '5035', type: 'pbd', r: 1, c: 11, d: '\n층 타입 : 복층\n침대타입 : King Bed + 복층에 2 Single Beds\n욕실타입 : 샤워부스', img: ['images/5033_1.jpg'] }, 

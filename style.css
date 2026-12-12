@@ -548,11 +548,11 @@ main { flex: 1; padding: 30px; overflow-y: auto; display: flex; flex-direction: 
 
 .widget-list-box {
     display: flex;
-    flex-direction: column; /* 가로 병렬 -> 세로 직렬 */
-    flex-wrap: wrap;
+    flex-direction: column;
     gap: 6px;
-    max-height: 180px;
-    overflow-y: auto;
+    max-height: 200px;
+    overflow-x: hidden; /* 가로 스크롤바 방지 */
+    overflow-y: auto;   /* 세로 스크롤바만 활성화 */
     padding: 10px;
     background-color: #f5f6fa;
     border-radius: 8px;
@@ -562,6 +562,9 @@ main { flex: 1; padding: 30px; overflow-y: auto; display: flex; flex-direction: 
 
 .widget-chip {
     width: 100%; /* 한 줄에 하나씩 깔끔하게 채우려면 추가, 내용 길이만큼만 쓰려면 제거 */
+    max-width: 100%;
+    white-space: normal;      /* 길어도 가로로 뻗지 않고 줄바꿈 */
+    word-break: break-word;
     background-color: #ffb7b7;
     border: 1px solid #d63031;
     color: #2f3542;

@@ -3,8 +3,20 @@ let totalSlides = 0;
 let currentImgIndex = 0;
 let currentImgList = [];
 
+function initF2BrokenBadges() {
+    const brokenCards = document.querySelectorAll('#f2 .room-card.is-broken');
+    brokenCards.forEach(card => {
+        if (card.querySelector('.room-broken')) return;
+        const brokenEl = document.createElement('div');
+        brokenEl.className = 'room-broken broken-right';
+        brokenEl.innerText = '고장';
+        card.appendChild(brokenEl);
+    });
+}
+
 window.onload = () => {
     buildArchitectLayout();
+    initF2BrokenBadges();
     [5, 6, 7, 8, 9].forEach(floorNo => {
         renderMapForFloor(floorNo);
     });

@@ -41,7 +41,7 @@ const floorData = {
         title: "7TH FLOOR",
         riverRooms: [
             {no: 7101, type: "IDT", info: "2 Single Beds"}, {no: 7102, type: "IDT", info: "2 Single Beds"}, {no: 7103, type: "IDT", info: "2 Single Beds"}, 
-            {no: 7105, type: "IDT", info: "2 Single Beds"}, {no: 7106, type: "IDT", info: "2 Single Beds"}, {no: 7107, type: "IDT", info: "2 Single Beds\n악취O-O-O(12/12~12/31)", broekn: true}, 
+            {no: 7105, type: "IDT", info: "2 Single Beds"}, {no: 7106, type: "IDT", info: "2 Single Beds"}, {no: 7107, type: "IDT", info: "2 Single Beds\n악취O-O-O(12/12~12/31)", broken: true}, 
             {no: 7108, type: "IDT", info: "2 Single Beds"}, {no: 7109, type: "IDT", info: "2 Single Beds"}, {no: 7110, type: "IDT", info: "2 Single Beds"}, 
             {no: 7111, type: "IDD", info: "Queen Bed"}, {no: 7112, type: "IDD", info: "Queen Bed"}, 
             {no: 7113, type: "IDT", info: "2 Single Beds"}, {no: 7115, type: "IDT", info: "2 Single Beds"}, {no: 7116, type: "IDT", info: "2 Single Beds\n악취O-O-O(12/6-12/11)"}, 

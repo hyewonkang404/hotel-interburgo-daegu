@@ -453,3 +453,116 @@ function checkMobileClose() {
         sidebar.classList.remove('open');
     }
 }
+
+// 본관(floorData) + 파크빌리지(complexFloorData) 전체 객실 통합 목록 생성
+function getAllRoomsData() {
+    const rooms = [];
+
+    if (typeof floorData !== 'undefined') {
+        Object.entries(floorData).forEach(([floorNo, data]) => {
+            const hotelList = [...(data.riverRooms || []), ...(data.parkRooms || [])];
+            hotelList.forEach(item => {
+                if (typeof item === 'object') {
+                    rooms.push({
+                        building: '본관',
+                        floor: `${floorNo}F`,
+                        no: String(item.no),
+                        type: item.type || '-',
+                        info: item.info || '등록된 히스토리/세부사항이 없습니다.',
+                        broken: Boolean(item.broken)
+                    });
+                } else {
+                    rooms.push({
+                        building: '본관',
+                        floor: `${floorNo}F`,
+                        no: String(item),
+                        type: Number(item) >= 9100 ? 'IPD' : 'IDT',
+                        info: '2 Single Beds',
+                        broken: false
+                    });
+                }
+            });
+        });
+    }
+
+    if (typeof complexFloorData !== 'undefined') {
+        Object.entries(complexFloorData).forEach(([gridId, list]) => {
+            const floorLabel = gridId.replace('dynamic-grid-', '').toUpperCase();
+            (list || []).forEach(room => {
+                rooms.push({
+                    building: '파크빌리지',
+                    floor: floorLabel,
+                    no: String(room.num),
+                    type: (room.type || '-').toUpperCase(),
+                    info: room.d || '등록된 히스토리/세부사항이 없습니다.',
+                    broken: Boolean(room.broken)
+                });
+            });
+        });
+    }
+
+    return rooms;
+}
+
+// 1) 현재 고장갯수 팝업 열기
+function openBrokenPopup() {
+    const allRooms = getAllRoomsData();
+    const brokenRooms = allRooms.filter(r => r.broken);
+
+    const summaryEl = document.getElementById('brokenSummaryText');
+    const listBoxEl = document.getElementById('brokenRoomListBox');
+
+    summaryEl.innerText = `현재 고장(O-O-O) 객실은 총 ${brokenRooms.length}개입니다.`;
+
+    if (brokenRooms.length === 0) {
+        listBoxEl.innerHTML = '<div class="widget-empty">현재 고장으로 표시된 객실이 없습니다.</div>';
+    } else {
+        listBoxEl.innerHTML = brokenRooms
+            .map(r => `<div class="widget-chip">${r.building} ${r.floor} · <strong>${r.no}호</strong> (${r.type})</div>`)
+            .join('');
+    }
+
+    document.getElementById('brokenPopupModal').classList.remove('hidden');
+}
+
+// 2) 룸 히스토리 객실번호 입력 팝업 열기
+function openHistoryInputPopup() {
+    const inputEl = document.getElementById('historyRoomInput');
+    document.getElementById('historyInputModal').classList.remove('hidden');
+    if (inputEl) {
+        inputEl.value = '';
+        setTimeout(() => inputEl.focus(), 50);
+    }
+}
+
+// 객실번호 입력 후 히스토리(info) 팝업 표시
+function submitRoomHistory() {
+    const inputEl = document.getElementById('historyRoomInput');
+    const targetNo = (inputEl ? inputEl.value : '').trim();
+
+    if (!targetNo) {
+        alert('객실번호를 입력해주세요.');
+        return;
+    }
+
+    const allRooms = getAllRoomsData();
+    const matched = allRooms.find(r => r.no === targetNo);
+
+    closeWidgetModal('historyInputModal');
+
+    const titleEl = document.getElementById('historyResultTitle');
+    const metaEl = document.getElementById('historyResultMeta');
+    const infoEl = document.getElementById('historyResultInfo');
+
+    if (!matched) {
+        titleEl.innerText = `${targetNo}호 조회 결과`;
+        metaEl.innerText = '일치하는 객실을 찾지 못했습니다.';
+        infoEl.innerText = '객실번호를 다시 확인해 주세요.';
+    } else {
+        titleEl.innerText = `${matched.no}호 룸 히스토리`;
+        metaEl.innerText = `${matched.building} ${matched.floor} | 타입: ${matched.type}${matched.broken ? ' | 상태: 고장(O-O-O)' : ''}`;
+        infoEl.innerText = matched.info;
+    }
+
+    document.getElementById('historyResultModal').classList.remove('hidden');
+}

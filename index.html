@@ -342,5 +342,72 @@
     </div>
 
     <script src="script.js"></script>
+    <!-- 캐릭터 채팅 아이콘 버튼 -->
+    <button id="chat-widget-btn" type="button" onclick="toggleChatWidget()" aria-label="객실 도우미 열기">
+        <img src="images/chat-character.jpg" alt="도우미 캐릭터" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <span class="chat-character-fallback" style="display: none;">🐱</span>
+    </button>
+
+    <!-- 채팅 메뉴 패널 -->
+    <div id="chat-widget-panel" class="chat-panel hidden">
+        <div class="chat-header">
+            <div class="chat-header-profile">
+                <img src="images/chat-character.jpg" alt="캐릭터" class="chat-mini-avatar" onerror="this.style.display='none';">
+                <div>
+                    <div class="chat-title">고먐미에게 물어봐</div>
+                    <div class="chat-subtitle">원하는 메뉴를 선택하세요</div>
+                </div>
+            </div>
+            <button type="button" class="chat-close-btn" onclick="toggleChatWidget()">&times;</button>
+        </div>
+
+        <div class="chat-menu-body">
+            <button type="button" class="chat-menu-action" onclick="openBrokenPopup()">
+                1) 현재 고장갯수
+            </button>
+            <button type="button" class="chat-menu-action" onclick="openHistoryInputPopup()">
+                2) 룸 히스토리
+            </button>
+        </div>
+    </div>
+
+    <!-- [팝업 1] 현재 고장 객실 갯수 및 객실번호 팝업 -->
+    <div id="brokenPopupModal" class="widget-modal hidden">
+        <div class="widget-modal-card">
+            <span class="widget-close-x" onclick="closeWidgetModal('brokenPopupModal')">&times;</span>
+            <h3>현재 고장 객실 현황</h3>
+            <p id="brokenSummaryText" class="widget-summary"></p>
+            <div id="brokenRoomListBox" class="widget-list-box"></div>
+            <button type="button" class="widget-primary-btn" onclick="closeWidgetModal('brokenPopupModal')">확인</button>
+        </div>
+    </div>
+
+    <!-- [팝업 2] 룸 히스토리 객실번호 입력 팝업 -->
+    <div id="historyInputModal" class="widget-modal hidden">
+        <div class="widget-modal-card">
+            <span class="widget-close-x" onclick="closeWidgetModal('historyInputModal')">&times;</span>
+            <h3>룸 히스토리 조회</h3>
+            <p class="widget-desc">조회할 객실번호를 입력하세요. (예: 5107, 3012)</p>
+            <input type="text" id="historyRoomInput" class="widget-input" placeholder="객실번호 입력" onkeydown="if(event.key==='Enter') submitRoomHistory();">
+            <div class="widget-btn-row">
+                <button type="button" class="widget-secondary-btn" onclick="closeWidgetModal('historyInputModal')">취소</button>
+                <button type="button" class="widget-primary-btn" onclick="submitRoomHistory()">조회</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- [팝업 3] 룸 히스토리 결과(info) 팝업 -->
+    <div id="historyResultModal" class="widget-modal hidden">
+        <div class="widget-modal-card">
+            <span class="widget-close-x" onclick="closeWidgetModal('historyResultModal')">&times;</span>
+            <h3 id="historyResultTitle">객실 히스토리</h3>
+            <p id="historyResultMeta" class="widget-meta"></p>
+            <div id="historyResultInfo" class="widget-info-box"></div>
+            <div class="widget-btn-row">
+                <button type="button" class="widget-secondary-btn" onclick="closeWidgetModal('historyResultModal'); openHistoryInputPopup();">다시 검색</button>
+                <button type="button" class="widget-primary-btn" onclick="closeWidgetModal('historyResultModal')">닫기</button>
+            </div>
+        </div>
+    </div>
 </body>
 </html>

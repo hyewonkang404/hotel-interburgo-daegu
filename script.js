@@ -25,7 +25,7 @@ window.onload = () => {
 const floorData = {
     5: {
         title: "5TH FLOOR",
-        riverRooms: [5101, 5102, 5103, 5105, 5106, {no: 5107, type: "IDT", info : "2 Single Beds\n악취O-O-O(12/8~12/31)", broken: true}, {no: 5108, type: "IDT", info : "2 Single Beds\n하수구 악취O-O-O(12/9~12/11)", broken: true}, 5109, 5110, 5111, 5112, 5113, 5115, 5116, 5117, 5118, 5119, 5120, 5121, 5122, 5123, 5125, 5126, 5127, 5128],
+        riverRooms: [5101, 5102, 5103, 5105, 5106, {no: 5107, type: "IDT", info : "2 Single Beds\n악취O-O-O(12/8~12/31)", broken: true}, {no: 5108, type: "IDT", info : "2 Single Beds\n하수구 악취O-O-O(12/9~12/31)", broken: true}, 5109, 5110, 5111, 5112, 5113, 5115, 5116, 5117, 5118, 5119, 5120, 5121, 5122, 5123, 5125, 5126, 5127, 5128],
         parkRooms: [
             {no: 5159, type: "IES", info: "King Bed\n욕실타입 : 샤워부스"}, {no: 5158, type: "IDD", info: "Handicapped Room"}, 
             {no: 5157, type: "IDT", info: "2 Single Beds"}, {no: 5156, type: "IDT", info: "2 Single Beds"}, {no: 5155, type: "IDT", info: "2 Single Beds"}, 
@@ -38,7 +38,7 @@ const floorData = {
     },
     6: {
         title: "6TH FLOOR",
-        riverRooms: [6101, 6102, 6103, 6105, 6106, 6107, 6108, 6109, 6110, 6111, 6112, 6113, 6115, 6116, 6117, 6118, 6119, 6120, 6121, 6122, 6123, 6125, 6126, 6127, 6128],
+        riverRooms: [6101, 6102, 6103, 6105, 6106, 6107, 6108, 6109, 6110, 6111, 6112, 6113, 6115, 6116, 6117, 6118, {no: 6119, type: "IDT", info : "2 Single Beds\n커피머신기 고장(12/13~12/15)", broken: true}, 6120, 6121, 6122, 6123, 6125, 6126, 6127, 6128],
         parkRooms: [
             {no: 6159, type: "IES", info: "King Bed\n욕실타입 : 샤워부스\n비데리모컨고장O-O-O, as 신청중", broken: true}, {no: 6158, type: "IDD", info: "Handicapped Room"}, 
             {no: 6157, type: "IDT", info: "2 Single Beds"}, {no: 6156, type: "IDT", info: "2 Single Beds"}, {no: 6155, type: "IDT", info: "2 Single Beds"}, 
@@ -86,7 +86,7 @@ const floorData = {
             {no: 8125, type: "IDD", info: "Queen Bed"}, {no: 8126, type: "IDS", info: "King Bed\n욕실타입 : 욕조"}],
         parkRooms: [
             {no: 8155, type: "IFS", info: "1 Double + 2 Singles"}, {no: 8153, type: "IFT", info: "Double + Single"}, {no: 8152, type: "IFT", info: "Double + Single"}, 
-            {no: 8151, type: "IFT", info: "Double + Single"}, {no: 8150, type: "ISS", info: "King Bed\n욕실타입 : 욕조"}, {no: 8139, type: "IFT", info: "Double + Single"},
+            {no: 8151, type: "IFT", info: "Double + Single"}, {no: 8150, type: "ISS", info: "King Bed\n욕실타입 : 욕조\n전기나감 시설신고완료O-O-O", broken: true}, {no: 8139, type: "IFT", info: "Double + Single"},
             {no: 8138, type: "IFT", info: "Double + Single"}, 
             {no: 8137, type: "IFT", info: "Double + Single"}, {no: 8136, type: "IFT", info: "Double + Single"}, {no: 8135, type: "IFT", info: "Double + Single"}, {no: 8133, type: "IFT", info: "Double + Single"}, {no: 8132, type: "IJS", info: "King Bed\n욕실타입 : 욕조"}, {no: 8131, type: "ISD", info: "Double Bed"}, {no: 8130, type: "ISD", info: "Double Bed"}, {no: 8129, type: "ISD", info: "Double Bed"}, {no: 8128, type: "ISD", info: "Double Bed"}, {no: 8127, type: "ISD", info: "Double Bed"}
         ]
@@ -96,7 +96,7 @@ const floorData = {
         riverRooms: [
             {no: 9101, type: "IPD", info: "Queen Bed\n복사열 심함(판매지양)"}, {no: 9102, type: "IPD", info: "Queen Bed"}, {no: 9103, type: "IPD", info: "Queen Bed"}, 
             {no: 9105, type: "IPD", info: "Queen Bed\n넷플릭스X"}, {no: 9106, type: "IPD", info: "Queen Bed\n넷플릭스X"}, {no: 9107, type: "IPD", info: "Queen Bed"}, 
-            {no: 9108, type: "IPD", info: "Queen Bed\n넷플릭스X\n변기물빠짐O-O-O(12/12~12/13)", broken: true}, {no: 9109, type: "IPD", info: "Queen Bed"}, {no: 9110, type: "IPD", info: "Queen Bed"}, 
+            {no: 9108, type: "IPD", info: "Queen Bed\n넷플릭스X\n변기물빠짐O-O-O(12/12~12/12)"}, {no: 9109, type: "IPD", info: "Queen Bed"}, {no: 9110, type: "IPD", info: "Queen Bed"}, 
             {no: 9111, type: "IPD", info: "Queen Bed"}, {no: 9112, type: "IPD", info: "Queen Bed\n음식냄새 판매금지(당직객실)", broken: true}, {no: 9113, type: "IPD", info: "Queen Bed"},
             {no: 9115, type: "IPD", info: "Queen Bed"}, {no: 9116, type: "IPD", info: "Queen Bed"}, {no: 9117, type: "IPD", info: "Queen Bed"}, 
             {no: 9118, type: "IPD", info: "Queen Bed"}, {no: 9119, type: "IPD", info: "Queen Bed\n26/8/31 객실 누수로 O-O-O"}, {no: 9120, type: "IPD", info: "Queen Bed"}, 

@@ -81,7 +81,7 @@ const floorData = {
             {no: 8108, type: "IFT", info: "Double + Single"}, {no: 8109, type: "IFT", info: "Double + Single"}, {no: 8110, type: "IFT", info: "Double + Single"}, 
             {no: 8111, type: "IDD", info: "Queen Bed"}, {no: 8112, type: "IDD", info: "Queen Bed\n악취O-O-O(12/5-12/11)"}, {no: 8113, type: "IDD", info: "Queen Bed"},
             {no: 8115, type: "IDD", info: "Queen Bed"}, {no: 8116, type: "IDD", info: "Queen Bed"}, {no: 8117, type: "IDD", info: "Queen Bed"}, 
-            {no: 8118, type: "IDD", info: "Queen Bed"}, {no: 8119, type: "IDD", info: "Queen Bed"}, {no: 8120, type: "IDD", info: "Queen Bed"}, 
+            {no: 8118, type: "IDD", info: "Queen Bed"}, {no: 8119, type: "IDD", info: "Queen Bed\n세면대볼 상태불량 판매지양12/31"}, {no: 8120, type: "IDD", info: "Queen Bed"}, 
             {no: 8121, type: "IDD", info: "Queen Bed"}, {no: 8122, type: "IDD", info: "Queen Bed"}, {no: 8123, type: "IDD", info: "Queen Bed"}, 
             {no: 8125, type: "IDD", info: "Queen Bed"}, {no: 8126, type: "IDS", info: "King Bed\n욕실타입 : 욕조"}],
         parkRooms: [
@@ -96,9 +96,9 @@ const floorData = {
         riverRooms: [
             {no: 9101, type: "IPD", info: "Queen Bed\n복사열 심함(판매지양)"}, {no: 9102, type: "IPD", info: "Queen Bed"}, {no: 9103, type: "IPD", info: "Queen Bed"}, 
             {no: 9105, type: "IPD", info: "Queen Bed\n넷플릭스X"}, {no: 9106, type: "IPD", info: "Queen Bed\n넷플릭스X"}, {no: 9107, type: "IPD", info: "Queen Bed"}, 
-            {no: 9108, type: "IPD", info: "Queen Bed\n넷플릭스X\n변기물빠짐O-O-O(12/12~12/12)"}, {no: 9109, type: "IPD", info: "Queen Bed"}, {no: 9110, type: "IPD", info: "Queen Bed"}, 
+            {no: 9108, type: "IPD", info: "Queen Bed\n넷플릭스X\n변기물빠짐LS판매금지(12/12~12/20)"}, {no: 9109, type: "IPD", info: "Queen Bed"}, {no: 9110, type: "IPD", info: "Queen Bed"}, 
             {no: 9111, type: "IPD", info: "Queen Bed"}, {no: 9112, type: "IPD", info: "Queen Bed\n음식냄새 판매금지(당직객실)", broken: true}, {no: 9113, type: "IPD", info: "Queen Bed"},
-            {no: 9115, type: "IPD", info: "Queen Bed"}, {no: 9116, type: "IPD", info: "Queen Bed"}, {no: 9117, type: "IPD", info: "Queen Bed"}, 
+            {no: 9115, type: "IPD", info: "Queen Bed"}, {no: 9116, type: "IPD", info: "Queen Bed"}, {no: 9117, type: "IPD", info: "Queen Bed\n세면대볼 상태불량 판매지양12/31"}, 
             {no: 9118, type: "IPD", info: "Queen Bed"}, {no: 9119, type: "IPD", info: "Queen Bed\n26/8/31 객실 누수로 O-O-O"}, {no: 9120, type: "IPD", info: "Queen Bed"}, 
             {no: 9121, type: "IPD", info: "Queen Bed"}, {no: 9122, type: "IPD", info: "Queen Bed"}, {no: 9123, type: "IPD", info: "Queen Bed"}, 
             {no: 9125, type: "IPD", info: "Queen Bed"}
@@ -383,25 +383,25 @@ const complexFloorData = {
         { num: '5026', type: 'pst', r: 5, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] }, { num: '5027', type: 'pst', r: 4, c: 2, d: '2 Single Beds\n우천시 누수 발생', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
         { num: '5028', type: 'pst', r: 3, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] }, { num: '5029', type: 'pst', r: 2, c: 2, d: '2 Single Beds', img: ['images/pst_1.jpg', 'images/pst_2.jpg'] },
         { num: '5031', type: 'psd', r: 1, c: 4, d: 'Double Bed', img: ['images/psd_1.jpg', 'images/psd_2.jpg'] }, { num: '5030', type: 'pds', r: 1, c: 2, d: '대표님객실', broken: 'right' },
-        { num: '5032', type: 'pbn', r: 1, c: 7, d: '\n층 타입 : 단층\n침대타입 : King Bed\n욕실타입 : 샤워부스', img: ['images/5032_1.jpg'] }, 
-        { num: '5033', type: 'pbd', r: 1, c: 9, d: '\n층 타입 : 복층\n침대타입 : King Bed + 복층에 2 Single Beds\n욕실타입 : 샤워부스', img: ['images/5033_1.jpg'] },
-        { num: '5035', type: 'pbd', r: 1, c: 11, d: '\n층 타입 : 복층\n침대타입 : King Bed + 복층에 2 Single Beds\n욕실타입 : 샤워부스', img: ['images/5033_1.jpg'] }, 
-        { num: '5036', type: 'pbl', r: 1, c: 13, d: '\n층 타입 : 복층\n침대타입 : King Bed\n욕실타입 : 월풀', img: ['images/5036_1.jpg'] },
-        { num: '5037', type: 'pbd', r: 4, c: 13, d: '\n층 타입 : 복층\n침대타입 : King Bed + 복층에 2 Single Beds\n욕실타입 : 샤워부스\n안전기 고장(판매지양)', img: ['images/5037_1.jpg'] }, 
-        { num: '5038', type: 'pbd', r: 4, c: 11, d: '\n층 타입 : 복층\n침대타입 : King Bed + 복층에 2 Single Beds\n욕실타입 : 샤워부스\n비데커버파손O-O-O(12/8~12/11)', img: ['images/5038_1.jpg'] },
-        { num: '5039', type: 'pbs', r: 4, c: 9, d: '\n층 타입 : 단층\n침대타입 : 2 Single Beds\n욕실타입 : 욕조', img: ['images/5039_1.jpg'] }, 
-        { num: '5050', type: 'pbr', r: 4, c: 7, d: '\n층 타입 : 복층\n침대타입 : 2 Double Beds\n욕실타입 : 월풀', img: ['images/5050_1.jpg'] }
+        { num: '5032', type: 'pbn', r: 1, c: 7, d: '\n층 타입 : 단층\n침대타입 : King Bed\n욕실타입 : 샤워부스', img: ['images/5032_1.jpg', 'images/5032_2.jpg', 'images/5032_3.jpg', 'images/5032_4.jpg'] }, 
+        { num: '5033', type: 'pbd', r: 1, c: 9, d: '\n층 타입 : 복층\n침대타입 : King Bed + 복층에 2 Single Beds\n욕실타입 : 샤워부스', img: ['images/5033_1.jpg', 'images/5033_2.jpg', 'images/5033_3.jpg', 'images/5033_4.jpg', 'images/5033_5.jpg'] },
+        { num: '5035', type: 'pbd', r: 1, c: 11, d: '\n층 타입 : 복층\n침대타입 : King Bed + 복층에 2 Single Beds\n욕실타입 : 샤워부스', img: ['images/5033_1.jpg', 'images/5033_2.jpg', 'images/5033_3.jpg', 'images/5033_4.jpg', 'images/5033_5.jpg'] }, 
+        { num: '5036', type: 'pbl', r: 1, c: 13, d: '\n층 타입 : 복층\n침대타입 : King Bed\n욕실타입 : 월풀', img: ['images/5036_1.jpg', 'images/5036_2.jpg', 'images/5036_3.jpg', 'images/5036_4.jpg', 'images/5036_5.jpg'] },
+        { num: '5037', type: 'pbd', r: 4, c: 13, d: '\n층 타입 : 복층\n침대타입 : King Bed + 복층에 2 Single Beds\n욕실타입 : 샤워부스\n안전기 고장(판매지양)', img: ['images/5037_1.jpg', 'images/5037_2.jpg', 'images/5037_3.jpg', 'images/5037_4.jpg'] }, 
+        { num: '5038', type: 'pbd', r: 4, c: 11, d: '\n층 타입 : 복층\n침대타입 : King Bed + 복층에 2 Single Beds\n욕실타입 : 샤워부스\n비데커버파손O-O-O(12/8~12/11)', img: ['images/5038_1.jpg', 'images/5038_2.jpg', 'images/5038_3.jpg', 'images/5038_4.jpg'] },
+        { num: '5039', type: 'pbs', r: 4, c: 9, d: '\n층 타입 : 단층\n침대타입 : 2 Single Beds\n욕실타입 : 욕조', img: ['images/5039_1.jpg', 'images/5039_2.jpg', 'images/5039_3.jpg', 'images/5039_4.jpg'] }, 
+        { num: '5050', type: 'pbr', r: 4, c: 7, d: '\n층 타입 : 복층\n침대타입 : 2 Double Beds\n욕실타입 : 월풀', img: ['images/5050_1.jpg', 'images/5050_2.jpg', 'images/5050_3.jpg', 'images/5050_4.jpg'] }
     ],
     'dynamic-grid-6f': [
-        { num: '6010', type: 'pbn', r: 1, c: 2, d: '\n층 타입 : 단층\n침대타입 : King Bed\n욕실타입 : 샤워부스', img: ['images/6010_1.jpg'] }, 
-        { num: '6009', type: 'pbs', r: 3, c: 2, d: '\n층 타입 : 복층\n침대타입 : King Bed\n욕실타입 : 샤워부스', img: ['images/6009_1.jpg'] },
-        { num: '6008', type: 'pbp', r: 5, c: 2, d: '\n층 타입 : 단층\n침대타입 : King Bed\n욕실타입 : 월풀', img: ['images/6008_1.jpg'] }, 
-        { num: '6007', type: 'pbp', r: 7, c: 2, d: '\n층 타입 : 복층\n침대타입 : King Bed\n욕실타입 : 월풀', img: ['images/6007_1.jpg'] },
-        { num: '6006', type: 'pbp', r: 9, c: 2, d: '\n층 타입 : 복층\n침대타입 : King Bed\n욕실타입 : 월풀', img: ['images/6006_1.jpg'] },
-        { num: '6001', type: 'pbs', r: 2, c: 4, d: '\n층 타입 : 복층\n침대타입 : 2 Single Beds\n욕실타입 : 샤워부스', img: ['images/6001_1.jpg'] }, 
-        { num: '6002', type: 'pbs', r: 4, c: 4, d: '\n층 타입 : 복층\n침대타입 : 2 Single Beds\n욕실타입 : 샤워부스', img: ['images/6001_1.jpg'] },
-        { num: '6003', type: 'pbd', r: 7, c: 4, d: '\n층 타입 : 단층\n침대타입 : King Bed\n욕실타입 : 욕조', img: ['images/6003_1.jpg'] }, 
-        { num: '6005', type: 'pbp', r: 9, c: 4, d: '\n층 타입 : 복층\n침대타입 : 2 Single Beds\n욕실타입 : 욕조', img: ['images/6005_1.jpg'] }
+        { num: '6010', type: 'pbn', r: 1, c: 2, d: '\n층 타입 : 단층\n침대타입 : King Bed\n욕실타입 : 샤워부스', img: ['images/6010_1.jpg', 'images/6010_2.jpg', 'images/6010_3.jpg'] }, 
+        { num: '6009', type: 'pbs', r: 3, c: 2, d: '\n층 타입 : 복층\n침대타입 : King Bed\n욕실타입 : 샤워부스', img: ['images/6009_1.jpg', 'images/6009_2.jpg', 'images/6009_3.jpg', 'images/6009_4.jpg'] },
+        { num: '6008', type: 'pbp', r: 5, c: 2, d: '\n층 타입 : 단층\n침대타입 : King Bed\n욕실타입 : 월풀', img: ['images/6008_1.jpg', 'images/6008_2.jpg', 'images/6008_3.jpg', 'images/6008_4.jpg'] }, 
+        { num: '6007', type: 'pbp', r: 7, c: 2, d: '\n층 타입 : 복층\n침대타입 : King Bed\n욕실타입 : 월풀', img: ['images/6007_1.jpg', 'images/6007_2.jpg', 'images/6007_3.jpg'] },
+        { num: '6006', type: 'pbp', r: 9, c: 2, d: '\n층 타입 : 복층\n침대타입 : King Bed\n욕실타입 : 월풀', img: ['images/6006_1.jpg', 'images/6006_2.jpg', 'images/6006_3.jpg', 'images/6006_4.jpg', 'images/6006_5.jpg'] },
+        { num: '6001', type: 'pbs', r: 2, c: 4, d: '\n층 타입 : 복층\n침대타입 : 2 Single Beds\n욕실타입 : 샤워부스', img: ['images/6001_1.jpg', 'images/6001_2.jpg', 'images/6001_3.jpg', 'images/6001_4.jpg'] }, 
+        { num: '6002', type: 'pbs', r: 4, c: 4, d: '\n층 타입 : 복층\n침대타입 : 2 Single Beds\n욕실타입 : 샤워부스', img: ['images/6001_1.jpg', 'images/6001_2.jpg', 'images/6001_3.jpg', 'images/6001_4.jpg'] },
+        { num: '6003', type: 'pbd', r: 7, c: 4, d: '\n층 타입 : 단층\n침대타입 : King Bed\n욕실타입 : 욕조', img: ['images/6003_1.jpg', 'images/6003_2.jpg', 'images/6003_3.jpg'] }, 
+        { num: '6005', type: 'pbp', r: 9, c: 4, d: '\n층 타입 : 복층\n침대타입 : 2 Single Beds\n욕실타입 : 욕조', img: ['images/6005_1.jpg', 'images/6005_2.jpg', 'images/6005_3.jpg'] }
     ]
 };
 
